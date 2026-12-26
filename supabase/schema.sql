@@ -1,4 +1,4 @@
--- Database for Sogge. Lim inn i SQL Editor i Supabase og kjør én gang.
+-- Database for Østigård. Lim inn i SQL Editor i Supabase og kjør én gang.
 -- Legg så inn familien nederst, med e-postadressene de skal logge inn med.
 
 create table if not exists medlem (epost text primary key, navn text);

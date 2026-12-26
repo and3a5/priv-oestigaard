@@ -126,7 +126,7 @@ function tegnLogg() {
 }
 $('ltype').onchange = $('laar').onchange = tegnLogg; $('nylev').onclick = () => ny('levering');
 $('csv').onclick = () => { const u = utvalg(), kol = ['dato', 'jorde', 'type', ...new Set(u.flatMap(({ k }) => S[k].felt.map(f => f.n)).filter(n => n !== 'dato'))]; const q = x => { x = x == null ? '' : typeof x === 'number' ? String(x).replace('.', ',') : String(x); if (/^[=+@-]/.test(x)) x = "'" + x; return '"' + x.replace(/"/g, '""') + '"'; };
-  const t = '\ufeff' + [kol, ...u.map(({ k, r }) => kol.map(c => c === 'jorde' ? felt(r) : c === 'type' ? S[k].navn : r[c]))].map(r => r.map(q).join(';')).join('\r\n'); const a = el('a'); a.href = URL.createObjectURL(new Blob([t], { type: 'text/csv' })); a.download = 'sogge-logg.csv'; a.click(); };
+  const t = '\ufeff' + [kol, ...u.map(({ k, r }) => kol.map(c => c === 'jorde' ? felt(r) : c === 'type' ? S[k].navn : r[c]))].map(r => r.map(q).join(';')).join('\r\n'); const a = el('a'); a.href = URL.createObjectURL(new Blob([t], { type: 'text/csv' })); a.download = 'ostigard-logg.csv'; a.click(); };
 for (const b of document.querySelectorAll('nav button')) b.onclick = () => { for (const x of document.querySelectorAll('nav button')) { const p = x === b; x.setAttribute('aria-pressed', p); $(x.dataset.v).hidden = !p; } $('nylev').disabled = !inne; map.invalidateSize(); };
 
 /* ---------- innlogging ---------- */

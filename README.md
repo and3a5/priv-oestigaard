@@ -1,4 +1,4 @@
-# Sogge gård
+# Østigård
 
 Kart over jordene med offentlige kartdata, og en logg i en SQL-database. Vanlig HTML, CSS og JavaScript. Ingen byggesteg.
 
