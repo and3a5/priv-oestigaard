@@ -28,7 +28,8 @@ async function slett(tabell, id) {
 
 /* ---------- kart ---------- */
 const map = L.map('map', { crs: L.CRS.Simple, minZoom: -4, maxZoom: 2, zoomSnap: .25 }); map.attributionControl.setPrefix(false);
-L.imageOverlay('data/kart.jpg', [[8900, 800], [14400, 4900]]).addTo(map);
+map.createPane('grovt').style.zIndex = 150; // under det skarpe kartet, vises bare til det er lastet
+L.imageOverlay('data/kart.jpg', [[8900, 800], [14400, 4900]], { pane: 'grovt' }).addTo(map);
 const Topo = L.GridLayer.extend({ createTile(c, ferdig) {
   const s = 256 / 2 ** c.z, x = 430000 + c.x * s, y = 6920000 - c.y * s, im = new Image(); im.alt = '';
   im.onload = () => ferdig(null, im); im.onerror = () => { im.style.display = 'none'; ferdig(null, im); };
