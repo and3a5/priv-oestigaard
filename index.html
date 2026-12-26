@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Sogge gård</title>
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="stil.css"></head><body>
+<header><h1>Sogge gård</h1><nav><button data-v="kart" aria-pressed="true">Kart</button><button data-v="logg" aria-pressed="false">Logg</button></nav><button id="inn" hidden>Logg inn</button></header>
+<p id="status" role="status" hidden></p>
+<main id="kart"><div id="map" aria-label="Kart over gården"></div><aside>
+ <section id="oversikt">
+  <details id="lagboks"><summary>Kartlag</summary><div id="lag"></div></details>
+  <div id="filter"></div><p id="sum"></p><div id="liste"></div>
+ </section>
+ <section id="skifte" hidden></section>
+</aside></main>
+<main id="logg" hidden><div class="rad"><button class="hoved" id="nylev">Ny levering til mølla</button><label>Type<select id="ltype"></select></label><label>År<select id="laar"></select></label><button id="csv">Last ned CSV</button></div><div id="ltab"></div></main>
+<dialog id="dlg"></dialog>
+<script src="vendor/leaflet.js"></script><script src="vendor/supabase.js"></script><script src="config.js"></script><script src="skjema.js"></script><script src="app.js"></script>
+</body></html>
