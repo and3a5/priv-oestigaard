@@ -26,7 +26,7 @@ Kart over jordene med offentlige kartdata, og en logg i en SQL-database. Vanlig 
 
 ## Legge ut siden
 
-Hold repoet privat. Koble det til Cloudflare Pages eller Netlify, uten byggekommando og med rotmappen som utmappe.
+Bruk GitHub Pages: Settings, Pages, Deploy from a branch, `main` og `/ (root)`. Privat repo krever betalt GitHub-konto. Alternativet er Cloudflare Pages, som også tar private repoer gratis.
 Selve siden og kartet blir åpne for alle som har adressen, men loggen krever innlogging.
 
 ## Endre loggen
